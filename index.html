@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adamant Compost | Official Payment Page</title>
+    <style>
+        /* --- RESET --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* --- NAVBAR --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(46, 125, 50, 0.95);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            padding: 12px 0;
+            display: flex;
+            justify-content: center;
+            z-index: 100;
+            backdrop-filter: blur(8px);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 40px;
+        }
+
+        nav li {
+            color: white;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        nav li:hover {
+            color: #a5d6a7;
+        }
+
+        /* --- HEADER --- */
+        header {
+            text-align: center;
+            padding: 120px 20px 60px;
+            color: #2e7d32;
+            animation: fadeInDown 1s ease;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #4e944f;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- MAIN CONTENT --- */
+        main {
+            padding: 50px 20px 80px;
+            text-align: center;
+        }
+
+        .card {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 40px 25px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .card h2 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        /* --- BUTTON --- */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #43a047, #2e7d32);
+            color: white;
+            padding: 14px 35px;
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            transition: background 0.3s ease, transform 0.2s ease;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #2e7d32, #1b5e20);
+            transform: translateY(-2px);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: #263238;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        footer a {
+            color: #81c784;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 0.95rem;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 20px;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .card {
+                padding: 25px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Policies</li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Adamant Compost</h1>
+        <p>Nourish Your Soil. Grow Naturally.</p>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <div class="card">
+            <h2>Welcome to Adamant Compost</h2>
+            <p>Adamant Compost is committed to promoting sustainable farming by providing eco-friendly compost solutions
+                for healthier soil and greener growth.</p>
+            <p>This is our official payment page, securely powered by Razorpay.</p>
+            <p><strong>Billing Label:</strong> ADAMANTCOMPOST</p>
+            <a href="https://rzp.io/l/YOUR-RAZORPAY-LINK" class="btn">Pay Now</a>
+        </div>
+
+        <div class="card">
+            <h2>Contact Information</h2>
+            <p><strong>Business Name:</strong> Adamant Compost</p>
+            <p><strong>Email:</strong> support@adamantcompost.com</p>
+            <p><strong>Phone:</strong> +91-8920769387
+            </p>
+            <p><strong>Address:</strong> 123 Eco Lane, Ghaziabad, Uttar Pradesh, India</p>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Adamant Compost. All Rights Reserved.</p>
+        <p>Billing Label: ADAMANTCOMPOST</p>
+        <p>
+            <a href="https://merchant.razorpay.com/policy/RVbmC5DUHf9NKI/terms">Terms & Conditions</a> |
+            <a href="https://merchant.razorpay.com/policy/RVbmC5DUHf9NKI/refund">Refund & Cancellation Policy</a> |
+            <a href="https://merchant.razorpay.com/policy/RVbmC5DUHf9NKI/shipping">Shipping & Delivery Policy</a> |
+            <a href="#">Contact Us</a>
+        </p>
+    </footer>
+</body>
+
+</html>
